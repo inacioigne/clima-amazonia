@@ -4,6 +4,21 @@
       "year": 2026,
       "img": "/issues/year26.png",
       "numbers": [
+          {
+            "month": "december",
+            "issues": [
+                {
+                  "number": 49,
+                  "url": "2026/1209",
+                  "img": "/boletim/2026/1209/cover/1209.webp"
+               } ,
+               {
+                  "number": 48,
+                  "url": "2026/1202",
+                  "img": "/boletim/2026/1202/cover/1202.webp"
+               } 
+            ]
+         },
          {
             "month": "november",
             "issues": [
