@@ -7,6 +7,11 @@
           {
             "month": "december",
             "issues": [
+               {
+                  "number": 50,
+                  "url": "2026/1216",
+                  "img": "/boletim/2026/1216/cover/1216.webp"
+               } ,
                 {
                   "number": 49,
                   "url": "2026/1209",
